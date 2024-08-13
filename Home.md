@@ -1,6 +1,6 @@
 Welcome to the Retailer_Reward_Program wiki!
 
-##Problem Statement!
+# Problem Statement!
 
 A retailer offers a rewards program to its customers, awarding points based on each recorded purchase.
 
