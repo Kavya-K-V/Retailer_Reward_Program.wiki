@@ -16,3 +16,8 @@ Open http://localhost:3000/ to view it in your browser.
 # npm test
 Launches the test runner in the interactive watch mode.
 
+# Screenshots of UI
+![image](https://github.com/user-attachments/assets/e4b482ac-3d36-4d60-bc4c-cd447dee74f3)
+![image](https://github.com/user-attachments/assets/ce70ca18-096d-4fc8-8e53-72a58ed9f22c)
+
+
